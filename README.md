@@ -1,5 +1,7 @@
 # ProvokeCounter
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bvsj3ZDWpF)
+
 A [Dalamud](https://github.com/goatcorp/Dalamud) plugin for Final Fantasy XIV that tracks how many times each party member uses **Provoke** during an instance and displays a live counter badge directly on the party list UI.
 
 Mostly useful for watching two tanks fight over aggro.
