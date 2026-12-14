@@ -49,6 +49,12 @@ Requires the [Dalamud.NET.Sdk](https://github.com/goatcorp/DalamudPackager).
 dotnet build ProvokeCounter/ProvokeCounter.csproj
 ```
 
+## Help and support
+
+Questions, bug reports and ideas are welcome on Discord: [join Vali's Plugins](https://discord.gg/bvsj3ZDWpF).
+
+The plugin is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/valiice). A donation is only a thank-you and buys nothing extra.
+
 ## License
 
 [AGPL-3.0](LICENSE.md)
